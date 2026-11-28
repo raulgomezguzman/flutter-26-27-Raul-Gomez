@@ -2,13 +2,16 @@ import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-class Enlace5 extends StatelessWidget {
-  const Enlace5({super.key});
+import './screens.dart';
+
+class Enlace3Textos extends StatelessWidget {
+  const Enlace3Textos({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("Quinta pantalla")),
+      appBar: AppBar(title: const Text("Sexta pantalla")),
+      drawer: const MenuLateral(),
       body: Padding(
         padding: const EdgeInsets.all(16.0),
         child: Column(

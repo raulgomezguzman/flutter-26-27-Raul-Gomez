@@ -1,12 +1,15 @@
 import 'package:flutter/material.dart';
 
-class Enlace2 extends StatelessWidget {
-  const Enlace2({super.key});
+import './screens.dart';
+
+class EnlaceColumnaFotos extends StatelessWidget {
+  const EnlaceColumnaFotos({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text("Tercera pantalla")),
+      drawer: const MenuLateral(),
       body: Center(
         child: Column(
           children: [

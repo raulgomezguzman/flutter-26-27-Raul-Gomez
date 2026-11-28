@@ -1,12 +1,15 @@
 import 'package:flutter/material.dart';
 
-class Enlace1 extends StatelessWidget {
-  const Enlace1({super.key});
+import './screens.dart';
+
+class EnlaceFotoConNombre extends StatelessWidget {
+  const EnlaceFotoConNombre({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text("Segunda pantalla")),
+      drawer: const MenuLateral(),
       body: Center(
         child: Column(
           mainAxisSize: MainAxisSize.min,

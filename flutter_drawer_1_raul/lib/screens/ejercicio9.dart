@@ -1,12 +1,15 @@
 import 'package:flutter/material.dart';
 
-class Enlace8 extends StatelessWidget {
-  const Enlace8({super.key});
+import './screens.dart';
+
+class EnlaceReto extends StatelessWidget {
+  const EnlaceReto({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("Octava pantalla")),
+      appBar: AppBar(title: const Text("Novena pantalla")),
+      drawer: const MenuLateral(),
       body: Container(
         alignment: Alignment.center,
         color: const Color(0xFFF3F1E8),

@@ -1,12 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../widgets/biografia_perfil.dart';
-import '../widgets/botones_accion.dart';
-import '../widgets/cuadricula_fotos.dart';
-import '../widgets/encabezado_perfil.dart';
-import '../widgets/estadisticas_perfil.dart';
-import '../widgets/historias_destacadas.dart';
-import '../widgets/navegacion_pestanas.dart';
+import './screens.dart';
 
 class PerfilInstagram extends StatelessWidget {
   const PerfilInstagram({super.key});
@@ -14,6 +8,8 @@ class PerfilInstagram extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      appBar: AppBar(title: Text("Undecima Pantalla")),
+      drawer: const MenuLateral(),
       body: SafeArea(
         child: SingleChildScrollView(
           child: Column(

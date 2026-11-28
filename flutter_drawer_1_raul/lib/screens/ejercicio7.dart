@@ -1,12 +1,15 @@
 import 'package:flutter/material.dart';
 
-class Enlace6 extends StatelessWidget {
-  const Enlace6({super.key});
+import './screens.dart';
+
+class Enlace3Imagenes extends StatelessWidget {
+  const Enlace3Imagenes({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("Sexta pantalla")),
+      appBar: AppBar(title: const Text("Septima pantalla")),
+      drawer: const MenuLateral(),
       body: Center(
         child: Padding(
           padding: const EdgeInsets.all(16.0),
@@ -30,7 +33,7 @@ class Enlace6 extends StatelessWidget {
               ),
             ],
           ),
-          ),
+        ),
       ),
     );
   }

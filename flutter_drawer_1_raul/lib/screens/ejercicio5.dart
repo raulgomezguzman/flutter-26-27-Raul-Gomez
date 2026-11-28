@@ -1,12 +1,15 @@
 import 'package:flutter/material.dart';
 
-class Enlace4 extends StatelessWidget {
-  const Enlace4({super.key});
+import './screens.dart';
+
+class Enlace5Fotos extends StatelessWidget {
+  const Enlace5Fotos({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text("Quinta pantalla")),
+      drawer: const MenuLateral(),
       body: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [

@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
-class Enlace7 extends StatelessWidget {
-  const Enlace7({super.key});
+import './screens.dart';
+
+class EnlacePiramide extends StatelessWidget {
+  const EnlacePiramide({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -9,7 +11,8 @@ class Enlace7 extends StatelessWidget {
     const spacing = 20.0;
 
     return Scaffold(
-      appBar: AppBar(title: const Text("Séptima pantalla")),
+      appBar: AppBar(title: const Text("Octava pantalla")),
+      drawer: const MenuLateral(),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(16),
         child: Center(
@@ -20,7 +23,11 @@ class Enlace7 extends StatelessWidget {
               children: [
                 Column(
                   children: [
-                    Icon(Icons.add_alarm_rounded, size: iconSize, color: Colors.black),
+                    Icon(
+                      Icons.add_alarm_rounded,
+                      size: iconSize,
+                      color: Colors.black,
+                    ),
                     const Text("Alarma"),
                   ],
                 ),
@@ -30,7 +37,11 @@ class Enlace7 extends StatelessWidget {
                     Expanded(
                       child: Column(
                         children: [
-                          Icon(Icons.email_outlined, size: iconSize, color: Colors.black),
+                          Icon(
+                            Icons.email_outlined,
+                            size: iconSize,
+                            color: Colors.black,
+                          ),
                           const Text("Correo"),
                         ],
                       ),
@@ -51,7 +62,11 @@ class Enlace7 extends StatelessWidget {
                     Expanded(
                       child: Column(
                         children: [
-                          Icon(Icons.favorite, size: iconSize, color: Colors.black),
+                          Icon(
+                            Icons.favorite,
+                            size: iconSize,
+                            color: Colors.black,
+                          ),
                           const Text("Favoritos"),
                         ],
                       ),
@@ -59,7 +74,11 @@ class Enlace7 extends StatelessWidget {
                     Expanded(
                       child: Column(
                         children: [
-                          Icon(Icons.music_note, size: iconSize, color: Colors.black),
+                          Icon(
+                            Icons.music_note,
+                            size: iconSize,
+                            color: Colors.black,
+                          ),
                           const Text("Música"),
                         ],
                       ),
@@ -67,7 +86,11 @@ class Enlace7 extends StatelessWidget {
                     Expanded(
                       child: Column(
                         children: [
-                          Icon(Icons.settings, size: iconSize, color: Colors.black),
+                          Icon(
+                            Icons.settings,
+                            size: iconSize,
+                            color: Colors.black,
+                          ),
                           const Text("Ajustes"),
                         ],
                       ),

@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
-class Enlace9 extends StatelessWidget {
-  const Enlace9({super.key});
+import './screens.dart';
+
+class EnlaceContador extends StatelessWidget {
+  const EnlaceContador({super.key});
 
   @override
   Widget build(BuildContext context) =>
@@ -41,7 +43,8 @@ class _MiClase extends State<MiClase> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(widget.title)),
+      appBar: AppBar(title: Text("Decima Pantalla")),
+      drawer: const MenuLateral(),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
